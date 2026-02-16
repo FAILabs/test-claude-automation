@@ -1,0 +1,4 @@
+title,description,project_path,labels,priority,assignee,issue_type,target_branch,context_files
+Add email validation to signup,"The signup endpoint /api/users accepts any email string without validation. Add proper email format validation using a regex check and return 422 with a clear error message on invalid input.",mygroup/backend,"bug,api",high,,bug,main,"src/routes/users.py,src/models/user.py"
+Create health check endpoint,"Add a GET /health endpoint that returns 200 OK with a JSON body containing the service version (from package metadata) and server uptime in seconds.",mygroup/backend,"feature,api",medium,,feature,main,""
+Add rate limiting to login endpoint,"The POST /api/auth/login endpoint has no rate limiting. Add rate limiting of 5 attempts per minute per IP address to prevent brute-force attacks. Return 429 Too Many Requests when the limit is exceeded.",mygroup/backend,"security,api",critical,,bug,main,src/routes/auth.py
